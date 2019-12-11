@@ -2,7 +2,7 @@
 
 ## Quick Start
 
-* Install
+* [Install](https://github.com/muguangyi/unlang/wiki/install)
 * Compile
 * First Script
 
