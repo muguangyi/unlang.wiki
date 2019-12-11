@@ -1,1 +1,3 @@
-Welcome to the unlang wiki!
+Idea from Blizzard Overwatch team tech speech ([Networking Scripted Weapons and Abilities](https://www.gdcvault.com/play/1024653/Networking-Scripted-Weapons-and-Abilities)) on GDC 2017, and implement the similiar scripting system in **Unity**.
+
+UNLang is not a scripting that could implement all game logic, but recommend building up common modules in lower level (C#) and export to UNLang, then all logic could be composed by UNLang visual editor.
